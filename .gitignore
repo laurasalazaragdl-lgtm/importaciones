@@ -1,0 +1,8 @@
+#Entorno virtual
+.venv/
+#archivos varios no necesarios para la ejecucion 
+DEPURACION/
+#llaves secretas o datos sensibles
+
+#Archivos temporales de python
+__pycache__/
